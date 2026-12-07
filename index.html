@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="da">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#25104b">
+  <title>Er det fredag i dag?</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 24px; font-family: system-ui, -apple-system, Segoe UI, sans-serif; color: white; background: linear-gradient(135deg,#171044,#57219b,#b52b9b); overflow-x: hidden; }
+    .card { position: relative; width: min(100%,680px); padding: clamp(32px,7vw,70px) 24px; text-align: center; border: 1px solid #ffffff44; border-radius: 28px; background: #ffffff18; box-shadow: 0 25px 70px #12052d66; backdrop-filter: blur(12px); }
+    .eyebrow { letter-spacing: .14em; text-transform: uppercase; font-size: .8rem; font-weight: 700; color: #e8ddff; }
+    h1 { font-size: clamp(2rem,6vw,3.4rem); margin: 25px 0; }
+    .answer { font-size: clamp(7rem,25vw,12rem); font-weight: 900; line-height: 1.1; color: #ffe76b; text-shadow: 0 8px 25px #35105688; animation: pulse 2s ease-in-out infinite; }
+    p { font-size: 1.2rem; }
+    .badge { display: inline-block; margin-top: 20px; padding: 12px 20px; border-radius: 99px; background: #ffffff25; font-weight: 600; }
+    .confetti { position: fixed; font-size: clamp(1.8rem,5vw,3.5rem); pointer-events: none; animation: float 3s ease-in-out infinite; }
+    .c1 { top: 9%; left: 8%; } .c2 { top: 15%; right: 9%; animation-delay: .6s; } .c3 { bottom: 12%; left: 12%; animation-delay: 1.2s; } .c4 { bottom: 12%; right: 10%; animation-delay: 1.8s; }
+    @keyframes pulse { 50% { transform: scale(1.06); } }
+    @keyframes float { 50% { transform: translateY(-20px) rotate(12deg); } }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; } }
+  </style>
+</head>
+<body>
+  <span class="confetti c1" aria-hidden="true">🎉</span>
+  <span class="confetti c2" aria-hidden="true">🥳</span>
+  <span class="confetti c3" aria-hidden="true">✨</span>
+  <span class="confetti c4" aria-hidden="true">🎊</span>
+  <main class="card">
+    <div class="eyebrow">📅 Det vigtigste spørgsmål</div>
+    <h1>Er det fredag i dag?</h1>
+    <div class="answer" aria-label="Ja">JA!</div>
+    <p>Det er altid fredag her. God weekend! 🥳</p>
+    <div class="badge">🎉 Fredagsgaranti: 100 %</div>
+  </main>
+</body>
+</html>
